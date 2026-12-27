@@ -5,9 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nordik Heats — Hot Sauces • Herbs • Tea</title>
   <meta name="description" content="Le feu du Nord, le goût du terroir belge. Sauces piquantes artisanales, herbes et élixirs nordiques. Un projet imaginé et fondé par Nicolas H. & Emmanuelle F." />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+
+  <!-- Open Graph / Partage réseaux & WhatsApp -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Nordik Heats — Hot Sauces • Herbs • Tea" />
+  <meta property="og:description" content="Le feu du Nord, le goût du terroir belge. Atelier en préparation à Le Rœulx — rejoignez le Clan." />
+  <meta property="og:image" content="assets/og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Inter:wght@300;400;500;600&family=Uncial+Antiqua&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -17,14 +28,14 @@
       <span>Nordik Heats</span>
     </a>
     <nav class="nav-links">
-      <a href="#genese">La Genèse</a>
+      <a href="#saga">La Saga</a>
       <a href="#creations">Les Créations</a>
-      <a href="#cercle" class="btn-nav">Rejoindre le cercle</a>
+      <a href="#clan" class="btn-nav">Rejoindre le clan</a>
     </nav>
   </header>
 
   <main id="top">
-    <!-- Hero — Mode Grimoire (sans médaillon) -->
+    <!-- Hero — Mode Grimoire -->
     <section class="hero">
       <div class="hero-overlay"></div>
       <div class="container hero-content">
@@ -35,19 +46,24 @@
         <p class="hero-tagline">Le feu du Nord, le goût du terroir belge.</p>
         <div class="hero-actions">
           <a href="#creations" class="btn btn-primary">Découvrir les créations</a>
-          <a href="#cercle" class="btn btn-ghost">Rejoindre le cercle</a>
+          <a href="#clan" class="btn btn-ghost">Rejoindre le clan</a>
         </div>
       </div>
     </section>
 
-    <!-- Manifeste -->
-    <section id="genese" class="section section-alt">
-      <div class="container narrow text-center">
-        <span class="kicker">Manifeste</span>
+    <!-- La Saga -->
+    <section id="saga" class="section section-alt">
+      <div class="container text-center reveal">
+        <span class="kicker">La Saga</span>
         <h2 class="section-title">Entre mythes nordiques et terroir belge</h2>
-        <p class="section-lead">
-          Né du contraste entre la fraîcheur de la Mer du Nord et les flammes du Valhalla.
-          Nous revisitons sauce piquante et infusion tels de véritables alchimistes.
+        <div class="rune-divider" aria-hidden="true"><span></span></div>
+
+        <figure class="saga-figure">
+          <img src="assets/saga-engraving.webp" alt="Gravure nordique : drakkar en Mer du Nord, mortier d'alchimiste, herbes et flammes du Valhalla" class="saga-img" loading="lazy" />
+        </figure>
+
+        <p class="saga-quote">
+          Où les embruns de la Mer du Nord rencontrent les braises du Valhalla.
         </p>
       </div>
     </section>
@@ -55,9 +71,10 @@
     <!-- Langhús — Nos Premières Créations -->
     <section id="creations" class="section">
       <div class="container">
-        <div class="text-center section-header">
+        <div class="text-center section-header reveal">
           <span class="kicker">Langhús</span>
           <h2 class="section-title">Nos Premières Créations</h2>
+          <div class="rune-divider" aria-hidden="true"><span></span></div>
           <p class="section-text">
             Six potions façonnées entre braise et brume.<br />
             Leurs secrets ne seront dévoilés qu'à l'ouverture de l'atelier.
@@ -65,7 +82,7 @@
         </div>
 
         <!-- Filtres + Légende pictos -->
-        <div class="tabs" role="tablist">
+        <div class="tabs reveal" role="tablist">
           <button class="tab-btn active" data-filter="all" role="tab">Toutes les créations (6)</button>
           <button class="tab-btn" data-filter="sauce" role="tab">
             <span class="tab-picto tab-picto-sauce" aria-hidden="true">
@@ -83,7 +100,7 @@
 
         <div class="grid-cards">
           <!-- Sauce 1 (Intensité 2/5) -->
-          <article class="card" data-category="sauce">
+          <article class="card reveal" data-category="sauce">
             <div class="card-media">
               <img src="assets/jormungandr.webp" alt="Les Larmes de Jörmungandr" loading="lazy" />
               <span class="card-picto badge-sauce" title="Sauce Piquante" aria-label="Sauce Piquante">
@@ -106,7 +123,7 @@
           </article>
 
           <!-- Sauce 2 (Intensité 3/5) -->
-          <article class="card" data-category="sauce">
+          <article class="card reveal" data-category="sauce">
             <div class="card-media">
               <img src="assets/thor.webp" alt="La Fureur de Thor — Mjolnir" loading="lazy" />
               <span class="card-picto badge-sauce" title="Sauce Piquante" aria-label="Sauce Piquante">
@@ -129,7 +146,7 @@
           </article>
 
           <!-- Sauce 3 (Intensité 4/5) -->
-          <article class="card" data-category="sauce">
+          <article class="card reveal" data-category="sauce">
             <div class="card-media">
               <img src="assets/hrafnar.webp" alt="Le Corbeau d'Odin — Hrafnar" loading="lazy" />
               <span class="card-picto badge-sauce" title="Sauce Piquante" aria-label="Sauce Piquante">
@@ -152,7 +169,7 @@
           </article>
 
           <!-- Thé 1 -->
-          <article class="card" data-category="tea">
+          <article class="card reveal" data-category="tea">
             <div class="card-media">
               <img src="assets/the-freya.webp" alt="L'Éveil de Freya" loading="lazy" />
               <span class="card-picto badge-tea" title="Élixir &amp; Thé" aria-label="Élixir &amp; Thé">
@@ -173,7 +190,7 @@
           </article>
 
           <!-- Thé 2 -->
-          <article class="card" data-category="tea">
+          <article class="card reveal" data-category="tea">
             <div class="card-media">
               <img src="assets/the-njord.webp" alt="Le Souffle de Njörd" loading="lazy" />
               <span class="card-picto badge-tea" title="Élixir &amp; Thé" aria-label="Élixir &amp; Thé">
@@ -194,7 +211,7 @@
           </article>
 
           <!-- Thé 3 -->
-          <article class="card" data-category="tea">
+          <article class="card reveal" data-category="tea">
             <div class="card-media">
               <img src="assets/the-urd.webp" alt="La Clairvoyance d'Urd" loading="lazy" />
               <span class="card-picto badge-tea" title="Élixir &amp; Thé" aria-label="Élixir &amp; Thé">
@@ -215,33 +232,47 @@
           </article>
         </div>
 
-        <!-- Coffre scellé -->
-        <div class="vault-teaser">
-          <img src="assets/ragnarok.webp" alt="Coffre secret Ragnarök" class="vault-thumb" loading="lazy" />
+        <!-- Coffre scellé (flouté + cadenas) -->
+        <div class="vault-teaser reveal">
+          <div class="vault-media">
+            <img src="assets/ragnarok.webp" alt="Coffre secret Ragnarök" class="vault-thumb" loading="lazy" />
+            <div class="vault-lock" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="11" width="16" height="10" rx="2" />
+                <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+              </svg>
+            </div>
+          </div>
           <div class="vault-copy">
             <span class="kicker">Coffre scellé</span>
             <h3>Éditions Ultimes en préparation</h3>
             <p>
               <em>Ragnarök</em> et d'autres créations hors-série reposent encore dans l'ombre.
-              Elles ne seront révélées qu'aux premiers initiés du cercle.
+              Elles ne seront révélées qu'aux premiers membres du Clan.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Le Cercle des Initiés -->
-    <section id="cercle" class="section section-alt">
-      <div class="container narrow text-center">
-        <h2 class="section-title">Le Cercle des Initiés</h2>
+    <!-- Le Clan (Waitlist Web3Forms prêt à brancher) -->
+    <section id="clan" class="section section-alt">
+      <div class="container narrow text-center reveal">
+        <h2 class="section-title">Le Clan</h2>
+        <div class="rune-divider" aria-hidden="true"><span></span></div>
         <p class="section-text">
-          Nos premières cuvées seront brassées en très petites séries. Rejoignez le cercle pour recevoir
+          Nos premières cuvées seront brassées en très petites séries. Rejoignez le clan pour recevoir
           l'accès prioritaire à l'ouverture — et un premier regard sur ce qui dort encore dans le coffre scellé.
         </p>
-        <form id="waitlist-form" class="waitlist-form">
-          <input type="email" id="waitlist-email" placeholder="votre@email.com" required />
-          <button type="submit" class="btn btn-primary">Rejoindre le cercle</button>
+        <form id="waitlist-form" class="waitlist-form" action="https://api.web3forms.com/submit" method="POST">
+          <!-- Remplace YOUR_ACCESS_KEY_HERE par ta clé gratuite sur https://web3forms.com -->
+          <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
+          <input type="hidden" name="subject" value="Nouvelle inscription au Clan Nordik Heats" />
+          <input type="checkbox" name="botcheck" style="display:none;" />
+          <input type="email" id="waitlist-email" name="email" placeholder="votre@email.com" required />
+          <button type="submit" class="btn btn-primary">Rejoindre le clan</button>
         </form>
+        <p class="rgpd-note">Uniquement pour l'alerte d'ouverture. Aucun spam, désinscription en un clic.</p>
         <p id="waitlist-msg" class="waitlist-msg" aria-live="polite"></p>
       </div>
     </section>
