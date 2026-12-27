@@ -1,9 +1,3 @@
-# Nordik Heats — Mode Grimoire (V4 Ready to Push)
+# Nordik Heats — Mode Grimoire (V5 Ready to Push)
 
-Pack statique optimisé en `.webp`, prêt pour GitHub Pages.
-
-## Remplacer les 3 visuels de thés par les nouvelles créations
-Enregistre les 3 nouvelles images générées dans la conversation dans `assets/` en remplaçant :
-- `assets/the-freya.webp` (L'Éveil de Freya)
-- `assets/the-njord.webp` (Le Souffle de Njörd)
-- `assets/the-urd.webp` (La Clairvoyance d'Urd)
+Pack complet 100 % prêt à pousser sur GitHub Pages, avec les 3 nouveaux visuels d'élixirs/thés intégrés et convertis en `.webp`.
