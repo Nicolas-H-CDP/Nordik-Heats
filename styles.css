@@ -459,3 +459,33 @@ img { max-width: 100%; display: block; }
     height: 34px;
   }
 }
+
+/* === Ajouts ciblés V10 Production (Chevrons celtiques sur les boutons d'action) === */
+.btn-nordic {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  padding: 0.85rem 1.35rem;
+}
+.btn-chevron {
+  width: 11px;
+  height: 20px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.btn-primary.btn-nordic .btn-chevron {
+  color: #e6cf9e;
+  opacity: 0.88;
+}
+.btn-ghost.btn-nordic .btn-chevron {
+  color: var(--gold);
+  opacity: 0.85;
+}
+.btn-ghost.btn-nordic:hover .btn-chevron {
+  color: var(--surface);
+  opacity: 1;
+}
+.btn-nordic:hover .btn-chevron {
+  opacity: 1;
+}
