@@ -23,9 +23,8 @@
 </head>
 <body>
   <header class="navbar">
-    <a href="#top" class="nav-brand">
-      <img src="assets/logo-nh.webp" alt="Monogramme NH Nordik Heats" class="nav-nh" />
-      <span>Nordik Heats</span>
+    <a href="#top" class="nav-brand" aria-label="Nordik Heats — Accueil">
+      <img src="assets/title-light.webp" alt="Nordik Heats" class="nav-title-img" />
     </a>
     <nav class="nav-links">
       <a href="#saga">La Saga</a>
@@ -66,11 +65,10 @@
           Où les embruns de la Mer du Nord rencontrent les braises du Valhalla.
         </p>
         <p class="saga-text">
-          Né du contraste entre la fraîcheur de la Mer du Nord et les flammes du Valhalla.
-          Nous revisitons sauce piquante et infusion tels de véritables alchimistes.
+          De ce contraste naissent nos sauces piquantes et nos infusions, façonnées tels de véritables élixirs d'alchimiste.
         </p>
         <p class="saga-sign">
-          <span>Nicolas</span><svg class="celtic-heart" viewBox="0 0 36 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="et" role="img"><path d="M18 30.5C18 30.5 4.5 21.8 4.5 11.8C4.5 7.2 8 4 12.2 4C15.1 4 17.1 5.6 18 7.5C18.9 5.6 20.9 4 23.8 4C28 4 31.5 7.2 31.5 11.8C31.5 21.8 18 30.5 18 30.5Z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 25.5C14.2 22.4 9.5 17.5 9.5 12.2C9.5 9.8 11.3 8.2 13.4 8.2C15.8 8.2 17.2 10.6 18 13.2C18.8 10.6 20.2 8.2 22.6 8.2C24.7 8.2 26.5 9.8 26.5 12.2C26.5 17.5 21.8 22.4 18 25.5Z" stroke="#186455" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 14.5C15.2 16.2 20.8 16.2 22.5 14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Emmanuelle</span>
+          <span>Nicolas</span><img src="assets/celtic-heart.webp" alt="et" class="celtic-heart-img" /><span>Emmanuelle</span>
         </p>
       </div>
     </section>
@@ -239,8 +237,9 @@
           </article>
         </div>
 
-        <!-- Coffre scellé (flouté + cadenas) -->
-        <div class="vault-teaser reveal">
+        <!-- Fjársjóðr — L'Ombre de Ragnarök (cliquable vers #clan + chevrons celtiques) -->
+        <a href="#clan" class="vault-teaser reveal" aria-label="Rejoindre le Clan pour découvrir L'Ombre de Ragnarök">
+          <svg class="vault-chevron vault-chevron-left" viewBox="0 0 24 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M18 8 L6 20 L18 32 L6 44 L18 56 L6 68 L18 80 L6 92 L18 104 L12 112" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 14 L18 20 L12 26 M12 38 L18 44 L12 50 M12 62 L18 68 L12 74 M12 86 L18 92 L12 98" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/></svg>
           <div class="vault-media">
             <img src="assets/ragnarok.webp" alt="Coffre secret Ragnarök" class="vault-thumb" loading="lazy" />
             <div class="vault-lock" aria-hidden="true">
@@ -251,14 +250,15 @@
             </div>
           </div>
           <div class="vault-copy">
-            <span class="kicker">Coffre scellé</span>
-            <h3>Éditions Ultimes en préparation</h3>
+            <span class="kicker">Fjársjóðr</span>
+            <h3>L’Ombre de Ragnarök</h3>
             <p>
-              <em>Ragnarök</em> et d'autres créations hors-série reposent encore dans l'ombre.
-              Elles ne seront révélées qu'aux premiers membres du Clan.
+              <em>Ragnarök</em> et d'autres cuvées hors-série reposent encore dans l'ombre.<br />
+              Leur secret ne sera révélé qu'aux premiers membres du Clan.
             </p>
           </div>
-        </div>
+          <svg class="vault-chevron vault-chevron-right" viewBox="0 0 24 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M6 8 L18 20 L6 32 L18 44 L6 56 L18 68 L6 80 L18 92 L6 104 L12 112" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 14 L6 20 L12 26 M12 38 L6 44 L12 50 M12 62 L6 68 L12 74 M12 86 L6 92 L12 98" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/></svg>
+        </a>
       </div>
     </section>
 
@@ -293,7 +293,7 @@
       </div>
       <div class="footer-right">
         <span class="founders-label">Un projet imaginé et fondé par</span>
-        <strong class="founders-names"><span>Nicolas H.</span><svg class="celtic-heart" viewBox="0 0 36 34" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="et" role="img"><path d="M18 30.5C18 30.5 4.5 21.8 4.5 11.8C4.5 7.2 8 4 12.2 4C15.1 4 17.1 5.6 18 7.5C18.9 5.6 20.9 4 23.8 4C28 4 31.5 7.2 31.5 11.8C31.5 21.8 18 30.5 18 30.5Z" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 25.5C14.2 22.4 9.5 17.5 9.5 12.2C9.5 9.8 11.3 8.2 13.4 8.2C15.8 8.2 17.2 10.6 18 13.2C18.8 10.6 20.2 8.2 22.6 8.2C24.7 8.2 26.5 9.8 26.5 12.2C26.5 17.5 21.8 22.4 18 25.5Z" stroke="#186455" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M13.5 14.5C15.2 16.2 20.8 16.2 22.5 14.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg><span>Emmanuelle F.</span></strong>
+        <strong class="founders-names"><span>Nicolas H.</span><img src="assets/celtic-heart.webp" alt="et" class="celtic-heart-img" /><span>Emmanuelle F.</span></strong>
       </div>
     </div>
     <div class="container footer-bottom">

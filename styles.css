@@ -369,3 +369,93 @@ img { max-width: 100%; display: block; }
   display: inline-flex;
   align-items: center;
 }
+
+/* === Ajouts ciblés V9 Production (zéro régression) === */
+.nav-title-img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
+
+/* Cœur celtique (Motif 1) */
+.celtic-heart-img {
+  display: inline-block;
+  width: 1.35em;
+  height: 1.35em;
+  object-fit: contain;
+  vertical-align: middle;
+  margin: 0 0.35em;
+  flex-shrink: 0;
+}
+
+/* Centrage parfait du cœur sur l'axe vertical dans La Saga */
+.saga-sign {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 0.45rem;
+  width: min(440px, 100%);
+  margin: 0 auto;
+}
+.saga-sign > span:first-child {
+  text-align: right;
+}
+.saga-sign > span:last-child {
+  text-align: left;
+}
+.saga-sign .celtic-heart-img {
+  margin: 0;
+}
+
+/* Coffre scellé cliquable + chevrons celtiques latéraux (PC & Mobile) */
+.vault-teaser {
+  position: relative;
+  padding: 1.35rem 2.75rem;
+  cursor: pointer;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+.vault-teaser:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(28, 34, 36, 0.10);
+}
+.vault-chevron {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 112px;
+  color: var(--gold);
+  opacity: 0.72;
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+.vault-teaser:hover .vault-chevron {
+  opacity: 1;
+}
+.vault-chevron-left {
+  left: 12px;
+}
+.vault-chevron-right {
+  right: 12px;
+}
+
+@media (max-width: 720px) {
+  .vault-teaser {
+    padding: 1.25rem 2rem;
+  }
+  .vault-chevron {
+    width: 14px;
+    height: 92px;
+  }
+  .vault-chevron-left {
+    left: 7px;
+  }
+  .vault-chevron-right {
+    right: 7px;
+  }
+}
+@media (max-width: 640px) {
+  .nav-title-img {
+    height: 34px;
+  }
+}
