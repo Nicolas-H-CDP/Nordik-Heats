@@ -1,5 +1,5 @@
 /* =========================================================
-   Nordik Heats — Mode Grimoire (V6 Ready to Push)
+   Nordik Heats — Mode Grimoire (V7 Ready to Push)
    ========================================================= */
 :root {
   --bg: #f4efe6;
@@ -48,6 +48,17 @@ img { max-width: 100%; display: block; }
 .narrow { max-width: 760px; }
 .text-center { text-align: center; }
 
+/* Cœur celtique inline */
+.celtic-heart {
+  display: inline-block;
+  width: 1.18em;
+  height: 1.18em;
+  vertical-align: -0.2em;
+  color: var(--gold);
+  margin: 0 0.25em;
+  flex-shrink: 0;
+}
+
 /* Reveal au scroll */
 .reveal {
   opacity: 0;
@@ -87,18 +98,19 @@ img { max-width: 100%; display: block; }
 .navbar {
   position: sticky; top: 0; z-index: 100;
   display: flex; align-items: center; justify-content: space-between;
-  padding: 0.85rem 5%;
-  background: rgba(244, 239, 230, 0.92);
+  padding: 0.8rem 5%;
+  background: rgba(244, 239, 230, 0.93);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
 .nav-brand {
-  display: flex; align-items: center; gap: 0.75rem;
+  display: flex; align-items: center; gap: 0.7rem;
   font-family: var(--font-display); font-weight: 700; letter-spacing: 0.08em; font-size: 1.02rem;
 }
-.nav-logo {
-  width: 44px; height: 44px; border-radius: 50%; object-fit: cover;
-  border: 1.5px solid var(--gold);
+.nav-nh {
+  height: 36px;
+  width: auto;
+  display: block;
 }
 .nav-links { display: flex; align-items: center; gap: 1.5rem; font-size: 0.92rem; color: var(--muted); }
 .nav-links a:hover { color: var(--text); }
@@ -166,10 +178,10 @@ img { max-width: 100%; display: block; }
 .section-text { color: var(--muted); }
 .section-header { max-width: 660px; margin: 0 auto 2.5rem; }
 
-/* La Saga — Gravure panoramique + accroche 1 ligne */
+/* La Saga — Gravure + accroche + texte explicatif + signature */
 .saga-figure {
   max-width: 960px;
-  margin: 0.5rem auto 1.6rem;
+  margin: 0.5rem auto 1.5rem;
 }
 .saga-img {
   width: 100%;
@@ -183,6 +195,23 @@ img { max-width: 100%; display: block; }
   font-weight: 600;
   color: var(--text);
   letter-spacing: 0.02em;
+  margin-bottom: 1rem;
+}
+.saga-text {
+  max-width: 680px;
+  margin: 0 auto 1.35rem;
+  font-size: 1rem;
+  color: var(--muted);
+}
+.saga-sign {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: 0.06em;
 }
 
 /* Tabs + Légende pictos */
@@ -301,7 +330,14 @@ img { max-width: 100%; display: block; }
 .footer-title-img { height: 58px; width: auto; }
 .footer-right { display: flex; flex-direction: column; align-items: flex-end; text-align: right; gap: 0.2rem; }
 .founders-label { font-size: 0.85rem; color: var(--muted); }
-.founders-names { font-family: var(--font-display); font-size: 1.05rem; color: var(--text); letter-spacing: 0.02em; }
+.founders-names {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  color: var(--text);
+  letter-spacing: 0.02em;
+}
 
 .footer-bottom {
   padding-top: 1.4rem;

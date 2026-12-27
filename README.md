@@ -1,8 +1,11 @@
-# Nordik Heats — Mode Grimoire (V6 Ready to Push)
+# Nordik Heats — Mode Grimoire (V7 Ready to Push)
 
-Pack complet 100 % prêt à pousser sur GitHub Pages.
+## Nouveautés V7
+- Header : monogramme **NH** détouré proprement depuis ton logo original (`assets/logo-nh.webp`) + favicon `NH`.
+- La Saga : texte complet restauré + signature **Nicolas [cœur celtique] Emmanuelle**.
+- Ætt / Le Clan : cohérence des sur-titres rétablie.
+- Cœur celtique bicolore (or/émeraude) en SVG vectoriel fin entre Nicolas et Emmanuelle (La Saga + Footer).
+- Sauces : recadrage rééquilibré des 3 sauces (`jormungandr.webp`, `thor.webp`, `hrafnar.webp`) pour que les 3 petites bouteilles à droite soient entières et alignées.
 
-## Activer la réception d'e-mails (gratuit, sans serveur)
-1. Va sur [web3forms.com](https://web3forms.com), entre ton adresse e-mail et récupère ta clé gratuite (`Access Key`).
-2. Dans `index.html`, remplace `YOUR_ACCESS_KEY_HERE` par cette clé.
-3. Pousse sur GitHub Pages — chaque inscription au Clan arrivera directement dans ta boîte mail.
+## Remplacer le visuel de Njörd
+Enregistre le nouveau visuel **Le Souffle de Njörd** généré dans la conversation et remplace `assets/the-njord.webp` (ou renvoie-le moi si tu veux que je le convertisse en `.webp` directement dans le ZIP).
